@@ -44,7 +44,10 @@
 # 文档
 
 安装及使用：https://233boy.com/sing-box/sing-box-script/
-
+安装命令,后期可改为自己的仓库地址
+```
+bash <(wget -qO- -o- https://github.com/233boy/sing-box/raw/main/install.sh)
+```
 # 帮助
 
 使用：`sing-box help`
